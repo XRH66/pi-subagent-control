@@ -1,7 +1,7 @@
 {
   "name": "pi-subagent-control",
-  "version": "1.1.0",
-  "description": "Session-scoped on/off switch for pi-subagents.",
+  "version": "1.2.0",
+  "description": "Session-scoped on/off switch for pi-subagents, plus a command to stop one running subagent.",
   "license": "MIT",
   "type": "module",
   "keywords": [
@@ -20,5 +20,8 @@
   },
   "peerDependencies": {
     "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test"
   }
 }
